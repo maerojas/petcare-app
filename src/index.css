@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+}
+
+@layer components {
+  .pc-container {
+    @apply mx-auto w-full max-w-md px-4 pb-24 pt-5;
+  }
+
+  .pc-card {
+    @apply rounded-2xl border border-slate-200 bg-white shadow-soft;
+  }
+
+  .pc-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition;
+  }
+
+  .pc-btn-primary {
+    @apply pc-btn bg-brand-600 text-white hover:bg-brand-700 active:bg-brand-800;
+  }
+
+  .pc-btn-secondary {
+    @apply pc-btn bg-tealish-600 text-white hover:bg-tealish-700 active:bg-tealish-800;
+  }
+
+  .pc-btn-ghost {
+    @apply pc-btn bg-transparent text-slate-700 hover:bg-slate-100 active:bg-slate-200;
+  }
+
+  .pc-input {
+    @apply block w-full rounded-xl border-slate-200 bg-white text-sm shadow-sm placeholder:text-slate-400 focus:border-brand-500 focus:ring-brand-500;
+  }
+
+  .pc-label {
+    @apply mb-1 block text-sm font-semibold text-slate-700;
+  }
+
+  .pc-h1 {
+    @apply text-2xl font-bold tracking-tight text-slate-900;
+  }
+
+  .pc-h2 {
+    @apply text-lg font-bold tracking-tight text-slate-900;
+  }
+}
